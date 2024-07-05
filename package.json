@@ -2,8 +2,8 @@
   "name": "turporepo-test",
   "private": true,
   "scripts": {
-    "build": "turbo build",
-    "dev": "turbo dev",
+    "build": "node init && turbo build",
+    "dev": "node init && turbo dev",
     "lint": "turbo lint",
     "format": "prettier --write \"**/*.{ts,tsx,md}\""
   },
@@ -21,7 +21,10 @@
     "node": ">=18"
   },
   "packageManager": "npm@9.8.1",
-  "workspaces": ["apps/*", "packages/*"],
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
   "dependencies": {
     "next": "^15.0.0-rc.0",
     "react": "^19.0.0-rc-f994737d14-20240522",
