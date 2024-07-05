@@ -3,12 +3,11 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev --turbo",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev --turbo",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "next lint"
   },
-
   "dependencies": {
     "@repo/ui": "*"
   },
@@ -17,7 +16,11 @@
     "@repo/typescript-config": "*"
   },
   "shadow": {
-    "dependencies": ["react", "react-dom", "next"],
+    "dependencies": [
+      "react",
+      "react-dom",
+      "next"
+    ],
     "devDependencies": [
       "typescript",
       "@types/node",
